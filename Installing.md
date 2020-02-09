@@ -1,4 +1,4 @@
-# SETUP TO RUN THE AXCESS1API PROJECT LOCALLY
+# SETUP TO RUN THE myproject PROJECT LOCALLY
 
 ## 1. Install Microsoft SQL Server
 
@@ -58,11 +58,11 @@ If successful, you should get to a sqlcmd command prompt: 1>.
 
 ### 3.1 If you get a connection failure, first attempt to diagnose the problem from the error message. Then review the connection troubleshooting recommendations.
 
-Create the axcess1 Database
+Create the myproject Database
 
 From the sqlcmd command prompt, paste the following Transact-SQL command to create a test database:
 
-CREATE DATABASE axcess1
+CREATE DATABASE myproject
 
 On the next line, write a query to return the name of all of the databases on your server:
 
