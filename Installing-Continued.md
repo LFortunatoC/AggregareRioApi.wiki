@@ -29,15 +29,15 @@ sudo apt update
 sudo apt install nginx
 
 ## 5. Configuring Nginx to Use the PHP Processor
-Copy the default and edit the axcess1.com file:
-sudo cp default axcess1.com
-sudo vim /etc/nginx/sites-available/axcess1.com
+Copy the default and edit the myproject.com file:
+sudo cp default myproject.com
+sudo vim /etc/nginx/sites-available/myproject.com
 and paste the content:
 > server {
 >         listen 80;
->         root /var/www/html/axcess1Api/public;
+>         root /var/www/html/myproject/public;
 >         index index.php index.html index.htm index.nginx-debian.html info.php;
->         server_name axcess1Api.com;
+>         server_name myproject.com;
 
 >         location / {
 >                 try_files $uri $uri/ =404;
@@ -53,8 +53,8 @@ and paste the content:
 >         }
 > }
 
-## 5. Define axcess1.com as default
-sudo ln -s /etc/nginx/sites-available/axcess1.com /etc/nginx/sites-enabled/
+## 5. Define myproject.com as default
+sudo ln -s /etc/nginx/sites-available/myproject.com /etc/nginx/sites-enabled/
 sudo unlink /etc/nginx/sites-enabled/default
 Note: If you ever need to restore the default configuration, you can do so by recreating the symbolic link, like this:
 sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/
