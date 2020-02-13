@@ -1,6 +1,8 @@
 ## Creating tables 
 * php artisan make:migration create_articles_table --create=articles
-* open the file and insert the required fields
+
+ //open the file and insert the required fields//
+
 * php artisan make:model Article
 * php artisan migrate
 
