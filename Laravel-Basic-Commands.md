@@ -5,6 +5,7 @@
 
 * php artisan make:model Article
 * php artisan migrate
+
 //open the file and insert the required fields//
 
 ## Create Controller and Resources
