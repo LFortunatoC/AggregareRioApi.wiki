@@ -8,6 +8,10 @@ Route::/middleware('auth:api')->/delete('item/{id}', 'ItemController@destroy');
 Route::get('item', 'ItemController@index');
 Route::get('item/{id}', 'ItemController@show');
 
+// Digitar no terminal
+
+php artisan serve
+
 
 //Configurar o POST para test
 
