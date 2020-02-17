@@ -9,6 +9,10 @@ Route::get('item', 'ItemController@index');
 Route::get('item/{id}', 'ItemController@show');
 
 
+//Configurar o POST para test
+
+https://drive.google.com/open?id=1ZsEqFLS_feX1ekSjq529uKi9a4YcI4dC
+
 
 
 
